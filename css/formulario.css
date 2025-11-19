@@ -1,0 +1,94 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: beige;
+}
+
+header {
+    font-size: 25px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.input_comlumn {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+input {
+    display: flex;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+
+input:focus {
+    outline: none;
+    border-bottom: 2px solid blue;
+}
+
+.button_center {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    flex-direction: column;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid;
+}
+
+button:hover {
+    background-color: aliceblue;
+}
+
+.tabla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(156, 224, 241);
+    padding: 20px;
+}
+
+thead {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+th {
+    padding: 10px;
+    margin-right: 10px;
+}
+
+tbody {
+    background-color: rgb(35, 35, 35);
+    padding: 10px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+td {
+    padding: 10px;
+}
